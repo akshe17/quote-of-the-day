@@ -1419,5 +1419,11 @@ Daily quotes tracked here.
 
 — *Abraham Lincoln*
 
+## 2026-12-01 10:22:59
+
+> Fate is in your hands and no one elses
+
+— *Byron Pulsifer*
+
 ---
 
