@@ -1425,5 +1425,11 @@ Daily quotes tracked here.
 
 — *Byron Pulsifer*
 
+## 2026-12-02 17:14:29
+
+> Fate is in your hands and no one elses
+
+— *Byron Pulsifer*
+
 ---
 
