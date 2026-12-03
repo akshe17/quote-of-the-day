@@ -1431,5 +1431,11 @@ Daily quotes tracked here.
 
 — *Byron Pulsifer*
 
+## 2026-12-03 21:19:34
+
+> You can observe a lot just by watching.
+
+— *Yogi Berra*
+
 ---
 
