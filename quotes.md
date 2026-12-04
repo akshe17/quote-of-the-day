@@ -1437,5 +1437,11 @@ Daily quotes tracked here.
 
 — *Yogi Berra*
 
+## 2026-12-04 10:55:09
+
+> Difficulties increase the nearer we get to the goal.
+
+— *Johann Wolfgang von Goethe*
+
 ---
 
