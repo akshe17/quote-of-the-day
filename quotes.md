@@ -1473,5 +1473,11 @@ Daily quotes tracked here.
 
 — *Abraham Lincoln*
 
+## 2026-12-10 10:08:28
+
+> You can observe a lot just by watching.
+
+— *Yogi Berra*
+
 ---
 
