@@ -1479,5 +1479,11 @@ Daily quotes tracked here.
 
 — *Yogi Berra*
 
+## 2026-12-11 11:22:52
+
+> You can observe a lot just by watching.
+
+— *Yogi Berra*
+
 ---
 
