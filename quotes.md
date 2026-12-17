@@ -1515,5 +1515,11 @@ Daily quotes tracked here.
 
 — *Thomas Edison*
 
+## 2026-12-17 02:01:33
+
+> You can observe a lot just by watching.
+
+— *Yogi Berra*
+
 ---
 
