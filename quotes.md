@@ -1521,5 +1521,11 @@ Daily quotes tracked here.
 
 — *Yogi Berra*
 
+## 2026-12-18 01:12:06
+
+> Fate is in your hands and no one elses
+
+— *Byron Pulsifer*
+
 ---
 
